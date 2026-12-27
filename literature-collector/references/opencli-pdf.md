@@ -1,6 +1,6 @@
 # 用 OpenCLIApp 下载机构全文
 
-下载前查看所在学校或研究单位及数据库平台的规定，确认是否允许自动下载及适用的频率和数量限制。遇到下载频率超限、账号冻结或访问被限制的提示时，暂停该平台的下载。 [下载风险说明](https://github.com/Doctors-of-Chaos/literature-collector#文献下载注意事项)
+下载前查看所在学校或研究单位及数据库平台的规定，确认是否允许自动下载及适用的频率和数量限制。遇到下载频率超限、账号冻结或访问被限制的提示时，暂停该平台的下载。 [下载风险说明](https://github.com/Doctor-of-Chaos/literature-collector#文献下载注意事项)
 
 公开 PDF 实测组合为 OpenCLIApp `0.1.38`（自带 `opencli` `1.8.6`）和 Browser Bridge `1.0.27`。首次接入图书馆后先下载一篇，确认 PDF 能打开并读到正文。
 
